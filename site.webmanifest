@@ -1,0 +1,17 @@
+{
+  "name": "Project Pricing Lab",
+  "short_name": "PPL",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f0e6",
+  "theme_color": "#172b27",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "description": "Private construction cost calculators for practical project planning."
+}

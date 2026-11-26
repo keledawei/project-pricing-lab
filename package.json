@@ -1,0 +1,20 @@
+{
+  "name": "project-pricing-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static project cost calculators for homeowners and contractors",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "check:all": "npm run check && npm run check:browser && npm run check:ui",
+    "check:browser": "node scripts/browser-check.mjs",
+    "check:ui": "node scripts/playwright-check.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.65.1"
+  }
+}

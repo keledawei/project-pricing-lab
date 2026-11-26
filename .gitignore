@@ -1,0 +1,4 @@
+qa-artifacts/
+.chrome-test/
+.edge-test/
+node_modules/

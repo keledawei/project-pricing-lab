@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://keledawei.github.io/project-pricing-lab/sitemap.xml

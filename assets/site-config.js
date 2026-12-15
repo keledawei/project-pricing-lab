@@ -1,7 +1,7 @@
 window.PPL_SITE = {
   name: "Project Pricing Lab",
   shortName: "PPL",
-  siteUrl: "",
+  siteUrl: "https://keledawei.github.io/project-pricing-lab",
   supportEmail: "",
   ads: {
     enabled: false,

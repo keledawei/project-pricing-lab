@@ -2,6 +2,12 @@
 
 Project Pricing Lab is a static-first collection of home-improvement cost calculators. Every estimate runs in the browser, so the site needs no database, API keys, or customer-support workflow.
 
+## Live site
+
+https://keledawei.github.io/project-pricing-lab/
+
+The site deploys to GitHub Pages through `.github/workflows/pages.yml` on every push to `main`.
+
 ## Revenue model
 
 The first release is intentionally free and useful. Monetization is layered on after traffic exists:
